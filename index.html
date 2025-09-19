@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERRY XMAS</title>
+    <link rel="stylesheet" href="xmas.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="gift">
+    <div class="gifttop">
+      <div class="ribbonleft"></div>
+      <div class="ribbonright"></div>
+      <div class="ribbontop"></div>
+    </div>
+    <div class="giftbody">
+      <div class="ribbonbottom"></div>
+    </div>
+    <div class="card">
+      <h2 class="giftcard">🎄 Merry Christmas 🎄</h2>
+    </div>
+    <div class="open"><h2>OPEN</h2></div>
+  </div>
+
+  <script>
+  document.querySelector('.gift').addEventListener('click', function() {
+    this.classList.toggle('active');
+  });
+</script>
+</body>
+</html>
