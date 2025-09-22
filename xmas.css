@@ -303,7 +303,7 @@ body {
     }
 
     .gift.active .giftcard {
-    transform: scale(1.5);
+    transform: scale(1.6);
     }
 
     .gift {
@@ -315,8 +315,8 @@ body {
     }
     .gift.active .card {
     top: -3%;
-    width: 53vh;
-    height: 14vh;
+    width: 52vh;
+    height: 13vh;
     opacity: 1;
     }
 }
