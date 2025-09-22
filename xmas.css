@@ -164,6 +164,7 @@ body {
     translate: -50% -50%;
     z-index: -2;
     filter: blur(15px);
+    animation: spin 10s linear infinite;
 }
 
 .giftcard {
@@ -301,13 +302,21 @@ body {
         overflow: hidden;
     }
 
-    .gift.active .card {
-    top: -1%;
-    width: 40vh;
-    height: 9vh;
+    .gift.active .giftcard {
+    transform: scale(1.5);
     }
 
-    .gift.active .giftcard {
-    transform: scale(1.2);
+    .gift {
+        transform: scale(0.6)
+    }
+
+    .gift.active {
+    transform: scale(0.8);
+    }
+    .gift.active .card {
+    top: -3%;
+    width: 53vh;
+    height: 14vh;
+    opacity: 1;
     }
 }
